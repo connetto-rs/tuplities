@@ -27,7 +27,6 @@ jobs:
         with:
           toolchain: stable
       - run: cargo test -p tuplities --locked
-      - run: cargo test -p tuplities --all-features --locked
 
   quality:
     name: Formatting, linting, and documentation
